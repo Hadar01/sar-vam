@@ -1,4 +1,4 @@
-"""Phase gates as runnable checks. python gate.py 1"""
+"""Phase gates as runnable checks. python scripts/gate.py 1"""
 import datetime
 import pathlib
 import re
@@ -6,7 +6,7 @@ import subprocess
 import sys
 import urllib.request
 
-ROOT = pathlib.Path(__file__).parent
+ROOT = pathlib.Path(__file__).parent.parent
 
 
 def git(*args: str) -> str:
