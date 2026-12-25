@@ -3,7 +3,7 @@
 STATUS: WAITING
 PHASE: 1
 LAST_UPDATE_SENT: none
-REPO: (fill in)
+REPO: https://github.com/Hadar01/sar-vam
 LIVE: (none yet)
 
 STATUS is READY (another phase can run now), WAITING (today's phase is finished, or I'm blocked) or DONE.
@@ -23,12 +23,9 @@ One a day, so there is real work to commit on all five days. If a phase finishes
   Gate: feature freeze at 2 PM, fixes only; live link tested on two phones; last update sent by 8 PM; final submission fields ready by 8 PM and sent by me by 10 PM.
 
 ## NEEDS_ME
-- **Before midnight tonight (25 Dec):** create an empty public GitHub repo, then run `git remote add origin <url>` and `git push -u origin main`. There is no `gh` CLI or remote on this machine, so I could not. Then `python gate.py 1` should pass.
-- After the push: fill LOCAL.md, complete outbox/update-1.md (repo URL, email) and send the update form at stage Started. No browser tool was available here.
+- Fill LOCAL.md, then send the update form at stage Started using outbox/update-1.md.
 - Read outbox/post-1.md and publish it if you like it; add the URL under Posts.
-- run.py's default `--model fable` failed (runs/1225-2108.txt: no access). Pass a model you have, e.g. `--model opus`.
 - Confirm my Luma email shows on the leaderboard.
-- Fill LOCAL.md and .env.
 - Watch Discord for the team form and the final submission form.
 
 ## Posts
@@ -36,6 +33,6 @@ One a day, so there is real work to commit on all five days. If a phase finishes
 
 ## Log
 (date | one line)
-25 Dec | `python sarvam_check.py` passes live: Bulbul v4-flash, Saaras v4, Prism, Mayura, 105B-conversations. first_call.py saves a 5.5 s Hindi greeting. gate.py added; phase 1 fails only on "public repo pushed" (needs me). .env created, .venv used for installs.
+25 Dec | `python sarvam_check.py` passes live: Bulbul v4-flash, Saaras v4, Prism, Mayura, 105B-conversations. first_call.py saves a 5.5 s Hindi greeting. scripts/gate.py added.
 25 Dec | Seen in the check: mayura:v1 turned "आज घुटने में दर्द" into "aajkal ghutan mein", wrong on both words. Try sarvam-translate:v1 for the call card in phase 2 and compare.
-25 Dec | Next: finish phase 1 (push + update form), then phase 2 on Sat 26 Dec.
+25 Dec | Helper scripts moved to scripts/. Check a gate with `python scripts/gate.py <phase>`.
