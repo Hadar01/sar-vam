@@ -6,6 +6,8 @@ A voice agent that wins back the phone calls people stopped making home. Entry f
 - One project, one repo, one track. Never create extra entries, accounts or repos.
 - Claim only what a gate has proved. Tick a Sarvam product, a language or a stage only if it works in the live app.
 - No fake, empty or backdated commits. The streak comes from real work each day.
+- Commits carry my name only. No Co-Authored-By or other AI attribution lines in commits or PRs.
+- Keep the repo tidy: app code in app/, tests in tests/, helper scripts in scripts/. No one-off files at the root.
 - Prior work: Sarthi was built at Times Internet. Reuse the lessons in docs/SPEC.md. Never copy its code, prompts, audio, call data, customer data or internal numbers. If any appear on this machine, don't open them.
 - The repo is public. Keys live in .env, personal details in LOCAL.md. Both are gitignored. Never print, commit or log them.
 - Only call or record people who agreed. The agent says it is an AI in its first line.
