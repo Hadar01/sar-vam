@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Edit", "Write", "WebFetch(domain:docs.sarvam.ai)", "WebFetch(domain:www.sarvam.ai)", "mcp__sarvam-docs",
+      "Bash(git add *)", "Bash(git commit *)", "Bash(git push)", "Bash(git push origin main)", "Bash(git status *)", "Bash(git status)", "Bash(git diff *)", "Bash(git log *)",
+      "Bash(python *)", "Bash(pip install *)", "Bash(pytest *)", "Bash(curl *)", "Bash(ls *)", "Bash(docker build *)"
+    ],
+    "deny": ["Read(./.env)", "Bash(git push --force *)", "Bash(git push -f *)", "Bash(rm -rf *)", "Bash(git commit --date *)"]
+  }
+}
